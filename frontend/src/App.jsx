@@ -11,7 +11,23 @@ const App = () => {
       <li>Applications of AI</li>
       <li>Future of AI</li>
     </ul>
-    </>   
+    
+    <form onSubmit={(e) => {
+      e.preventDefault();
+      const name = e.target.name.value;
+      const email = e.target.email.value;
+      const message = e.target.message.value;
+      console.log("Name: ", name);
+      console.log("Email: ", email);
+      console.log("Message: ", message);
+    }}>
+      <input type="text" name="name" placeholder="Name" required />
+      <input type="email" name="email" placeholder="Email" required /> 
+      
+      <button type="submit">Submit</button>
+    </form>
+    </> 
+       
   )
 }
 
