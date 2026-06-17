@@ -21,8 +21,9 @@ const App = () => {
       console.log("Email: ", email);
       console.log("Message: ", message);
     }}>
-      <input type="text" name="name" placeholder="Name" required />
-      <input type="email" name="email" placeholder="Email" required /> 
+      <input type="text" name="name" placeholder="Name" required /><br />
+      <input type="email" name="email" placeholder="Email" required /><br /> 
+      <textarea name="message" placeholder="Message" required></textarea><br /> 
       
       <button type="submit">Submit</button>
     </form>
